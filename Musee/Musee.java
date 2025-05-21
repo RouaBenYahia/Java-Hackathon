@@ -73,12 +73,7 @@ public class Musee {
         ArrayList<Salle> listeSalle = new ArrayList<Salle>();
         for (int batIndex = 0; batIndex < this.batiments.size(); batIndex++) {
             Batiment batiment = this.batiments.get(batIndex);
-            for (int nivIndex = 0; nivIndex < batiment.niveaux.size(); nivIndex++) {
-                Niveau niveau = batiment.niveaux.get(nivIndex);
-                for (int salleIndex = 0; salleIndex < niveau.salles.size(); salleIndex++) {
-                    listeSalle.add(niveau.salles.get(salleIndex));
-                }
-            }
+            batiment.getSalles();
         }
         return listeSalle;
     }
