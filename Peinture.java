@@ -18,7 +18,7 @@ public class Peinture extends Oeuvre{
         return support;
     }
 
-    public void setSUpport(String support){
+    public void setSupport(String support){
         this.support=support;
     }
 }
