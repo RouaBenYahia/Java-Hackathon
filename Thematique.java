@@ -1,5 +1,3 @@
-import java.util.ArrayList;
-
 class Thematique extends Visite {
     String theme;
     int indexSalle;
@@ -8,13 +6,13 @@ class Thematique extends Visite {
         genereVisite(theme, musee);
     }
 
-    void genereVisite(String theme, musee){
+    void genereVisite(String theme, Musee musee) {
 
     }
 
     public Salle salleSuivante() throws ArrayIndexOutOfBoundsException{
         if (this.indexSalle <= this.listeSalle.size()){
-            this.listeSalle.get(indexSalle+1)
+            return this.listeSalle.get(indexSalle+1);
         }
         else{
             throw new ArrayIndexOutOfBoundsException("La visite est terminée");
