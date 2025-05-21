@@ -62,8 +62,9 @@ public class Salle {
     public int getIndexSalle() {
         return this.indexSalle;
     }
-    public int calculernbVisiteurMoyen(){
 
+    public int calculernbVisiteurMoyen() {
+        return 0;
     }
 
     public String toString() {
