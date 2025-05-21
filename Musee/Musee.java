@@ -78,4 +78,13 @@ public class Musee {
         return listeSalle;
     }
 
+    public String toString() {
+        String resultat = "Le musee s'appelle " + this.nom + " et est situe a " + this.ville + ", " + this.pays
+                + ". Il contient " + batiments.size() + " batiment : \n";
+        for (int i = 0; i < batiments.size(); i++) {
+            resultat = resultat + batiments.get(i).toString() + "\n";
+        }
+        return resultat;
+    }
+
 }

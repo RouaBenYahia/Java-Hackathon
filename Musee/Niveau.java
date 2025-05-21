@@ -47,4 +47,11 @@ public class Niveau {
         return this.salles;
     }
 
+    public String toString() {
+        String resultat = "Niveau " + this.numero + " avec " + this.salles.size() + " salle :\n";
+        for (int i = 0; i < this.salles.size(); i++) {
+            resultat = resultat + this.salles.get(i).toString() + "\n";
+        }
+        return resultat;
+    }
 }
