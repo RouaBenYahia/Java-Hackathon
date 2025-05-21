@@ -1,6 +1,7 @@
-public class Specimentvivant {
-    protected String nom;
-    public Specimentvivant (String nom){
+package Musee;
+public class Periodehistorique {
+     protected String nom;
+    public Periodehistorique(String nom){
         this.nom=nom;
     }
       public String getNom(){
@@ -11,5 +12,6 @@ public class Specimentvivant {
         nom.concat(nom1);
     
     }
+    
     
 }

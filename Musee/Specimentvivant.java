@@ -1,6 +1,7 @@
-public class MouvementArtistique {
+package Musee;
+public class Specimentvivant {
     protected String nom;
-    public MouvementArtistique(String nom){
+    public Specimentvivant (String nom){
         this.nom=nom;
     }
       public String getNom(){

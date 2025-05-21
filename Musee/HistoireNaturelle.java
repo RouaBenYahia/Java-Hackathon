@@ -1,3 +1,4 @@
+package Musee;
 import java.util.ArrayList;
 
 public class HistoireNaturelle extends Musee  {

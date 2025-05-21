@@ -1,6 +1,8 @@
-public class Collection {
+package Musee;
+public class Discipline {
+    
     protected String nom;
-    public Collection(String nom){
+    public Discipline(String nom){
         this.nom=nom;
     }
       public String getNom(){
@@ -11,4 +13,5 @@ public class Collection {
         nom.concat(nom1);
     
     }
+    
 }

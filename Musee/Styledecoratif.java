@@ -1,3 +1,4 @@
+package Musee;
 public class Styledecoratif {
      protected String nom;
     public Styledecoratif(String nom){

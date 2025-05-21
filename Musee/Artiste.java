@@ -1,3 +1,4 @@
+package Musee;
 public class Artiste {
     protected String nom;
     protected String prenom;

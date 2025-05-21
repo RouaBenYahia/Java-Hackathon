@@ -1,3 +1,4 @@
+package Musee;
 import java.util.ArrayList;
 
 public class Salle {
@@ -6,14 +7,16 @@ public class Salle {
     protected int nbVisiteur;
     protected int nbVisiteurMoyen; 
     protected boolean SalleAccessible;
+    protected int Salleindex;
     protected ArrayList<Salle> sallesvoisines;
 
 
-    public Salle(String theme,int nbVisiteurMoyen,int nbVisiteur,boolean SalleAccessible){
+    public Salle(String theme,int nbVisiteurMoyen,int nbVisiteur,boolean SalleAccessible,int Salleindex){
         this.theme=theme;
         this.nbVisiteur=nbVisiteur;
         this.nbVisiteurMoyen=nbVisiteurMoyen;
         this.SalleAccessible=SalleAccessible;
+        this.Salleindex=Salleindex;
         this.sallesvoisines= new ArrayList<>();
     
 }

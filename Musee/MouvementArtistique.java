@@ -1,7 +1,7 @@
-public class Discipline {
-    
+package Musee;
+public class MouvementArtistique {
     protected String nom;
-    public Discipline(String nom){
+    public MouvementArtistique(String nom){
         this.nom=nom;
     }
       public String getNom(){

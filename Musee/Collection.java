@@ -1,6 +1,7 @@
-public class Periodehistorique {
-     protected String nom;
-    public Periodehistorique(String nom){
+package Musee;
+public class Collection {
+    protected String nom;
+    public Collection(String nom){
         this.nom=nom;
     }
       public String getNom(){
@@ -11,6 +12,4 @@ public class Periodehistorique {
         nom.concat(nom1);
     
     }
-    
-    
 }

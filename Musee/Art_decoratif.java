@@ -1,4 +1,7 @@
+package Musee;
+
 import java.util.ArrayList;
+
 
 public class Art_decoratif extends Musee {
     boolean design_contemporain;
