@@ -1,10 +1,40 @@
 
 import Oeuvres.*;
+import Utilisateur.*;
 import Musee.*;
 
 public class Main {
     public static void main(String[] args) {
-        testOeuvres();
+        System.out.println("====Test Class Oeuvres====");
+        Peinture peinture = new Peinture("a", "aab", "c", "d");
+        Sculpture sculpture = new Sculpture("e", "f", "g", "h");
+        Manuscrits manuscrit = new Manuscrits("i", "j", "k", "l");
+
+        System.out.println("Titre : " + peinture.getTitre());
+        System.out.println("Auteur : " + peinture.getAuteur());
+        System.out.println("Description : " + peinture.getDescription());
+        System.out.println("Thème : " + peinture.getTheme());
+
+        peinture.setTechnique("huile");
+        System.out.println("Technique : " + peinture.getTechnique());
+
+        System.out.println("Titre : " + sculpture.getTitre());
+        System.out.println("Auteur : " + sculpture.getAuteur());
+
+        sculpture.setHauteur(10);
+        System.out.println("Hauteur : " + sculpture.getHauteur());
+
+        sculpture.setMateriaux("marbre");
+        System.out.println("Matériaux : " + sculpture.getMateriaux());
+
+        manuscrit.setLangue("italien");
+        System.out.println("Langue : " + manuscrit.getLangue());
+
+        manuscrit.setAuteur("da Vinci");
+        System.out.println("Auteur : " + manuscrit.getAuteur());
+
+        System.out.println("Titre : " + manuscrit.getTitre());
+
         System.out.println("============Creation Musee et deroule d'une visite de test=================");
         Musee polytechMusee = new Musee("Polytech", "Nantes", "France", 0, 0); // Creation du musee
         Batiment iresteMusee = new Batiment("IRESTE", 0, 0);// Creation de 2 batiment
@@ -48,40 +78,18 @@ public class Main {
         rdcIsitem.ajouterSalle(e003);
         PremierIsitem.ajouterSalle(e101);
 
-        System.out.println(polytechMusee);
+        System.out.println(polytechMusee); // On affiche l'ensemble du musee dans la console pour verifier que tout est
+                                           // bon
+
+        System.out.println("=====Creation visiteur et lancement de visite====");
+
+        Visiteur visiteur = new Visiteur("Normand", "Nicolas", "France", 25, "Libre", polytechMusee);
+
+        visiteur.seDeplacer();
+        System.out.println(visiteur);
     }
 
     public static void testOeuvres() {
-
-        System.out.println("====Test Class Oeuvres====");
-        Peinture peinture = new Peinture("a", "aab", "c", "d");
-        Sculpture sculpture = new Sculpture("e", "f", "g", "h");
-        Manuscrits manuscrit = new Manuscrits("i", "j", "k", "l");
-
-        System.out.println("Titre : " + peinture.getTitre());
-        System.out.println("Auteur : " + peinture.getAuteur());
-        System.out.println("Description : " + peinture.getDescription());
-        System.out.println("Thème : " + peinture.getTheme());
-
-        peinture.setTechnique("huile");
-        System.out.println("Technique : " + peinture.getTechnique());
-
-        System.out.println("Titre : " + sculpture.getTitre());
-        System.out.println("Auteur : " + sculpture.getAuteur());
-
-        sculpture.setHauteur(10);
-        System.out.println("Hauteur : " + sculpture.getHauteur());
-
-        sculpture.setMateriaux("marbre");
-        System.out.println("Matériaux : " + sculpture.getMateriaux());
-
-        manuscrit.setLangue("italien");
-        System.out.println("Langue : " + manuscrit.getLangue());
-
-        manuscrit.setAuteur("da Vinci");
-        System.out.println("Auteur : " + manuscrit.getAuteur());
-
-        System.out.println("Titre : " + manuscrit.getTitre());
 
     }
 }

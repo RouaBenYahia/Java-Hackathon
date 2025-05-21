@@ -13,4 +13,8 @@ public class Visite {
         listeSalle.add(Salle);
         nbSalle = nbSalle + 1;
     }
+
+    public Salle getSalleActuelle() {
+        return this.salleActuelle;
+    }
 }
