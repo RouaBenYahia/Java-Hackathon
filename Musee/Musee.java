@@ -1,4 +1,5 @@
 package Musee;
+
 import java.util.ArrayList;
 
 public class Musee {
@@ -9,60 +10,63 @@ public class Musee {
     protected int nbVisiteur;
     protected ArrayList<Batiment> batiments;
 
-    public Musee(String nom,String ville, String pays, int nbVisiteurMoyen,int nbVisiteur){
-        this.nom=nom;
-        this.ville=ville;
-        this.pays=pays;
-        this.nbVisiteur=nbVisiteur;
-        this.nbVisiteurMoyen=nbVisiteurMoyen;
-       this.batiments = new ArrayList<>();
+    public Musee(String nom, String ville, String pays, int nbVisiteurMoyen, int nbVisiteur) {
+        this.nom = nom;
+        this.ville = ville;
+        this.pays = pays;
+        this.nbVisiteur = nbVisiteur;
+        this.nbVisiteurMoyen = nbVisiteurMoyen;
+        this.batiments = new ArrayList<>();
     }
 
-    public String getNom(){
+    public String getNom() {
         return this.nom;
     }
-     public String getVille(){
+
+    public String getVille() {
         return this.ville;
     }
-     public String getPays(){
+
+    public String getPays() {
         return this.pays;
     }
 
-    public int getnbVisiteurMoyen(){
+    public int getnbVisiteurMoyen() {
         return this.nbVisiteurMoyen;
     }
-    public int getnbVisiteur(){
+
+    public int getnbVisiteur() {
         return this.nbVisiteur;
     }
 
-    public  void setNom(String nom1){
-        this.nom="";
+    public void setNom(String nom1) {
+        this.nom = "";
         nom.concat(nom1);
-    
+
     }
 
-      public  void setVille(String ville1){
-        this.ville="";
+    public void setVille(String ville1) {
+        this.ville = "";
         ville.concat(ville1);
-    
+
     }
-      public  void setPays(String pays1){
-        this.pays="";
+
+    public void setPays(String pays1) {
+        this.pays = "";
         pays.concat(pays1);
-    
+
     }
-    public void ajouterBatiment(Batiment b ){
+
+    public void ajouterBatiment(Batiment b) {
         batiments.add(b);
-    } 
-    public int getNombreBatiments(){
+    }
+
+    public int getNombreBatiments() {
         return batiments.size();
     }
 
-    public void supprimerBatimen(Batiment b ){
+    public void supprimerBatimen(Batiment b) {
         batiments.remove(b);
     }
-
-    
-
 
 }
