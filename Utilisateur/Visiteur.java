@@ -66,6 +66,6 @@ public class Visiteur extends Utilisateur {
 
     public String toString() {
         return "Je suis " + this.nom + " " + this.prenom + " et je suis une viste " + this.typeVisite
-                + ". \n Je suis actuellement dans la salle " + this.visite.getSalleActuelle();
+                + ". \n Je suis actuellement dans la salle " + this.visite.getSalleActuelle().nom;
     }
 }

@@ -1,6 +1,9 @@
 
 import Oeuvres.*;
+import Oeuvres.Peinture;
+import Oeuvres.Sculpture;
 import Utilisateur.*;
+
 import Musee.*;
 
 public class Main {
@@ -80,11 +83,18 @@ public class Main {
 
         System.out.println(polytechMusee); // On affiche l'ensemble du musee dans la console pour verifier que tout est
                                            // bon
-        System.out.println(polytechMusee.getSalles());
-
         System.out.println("=====Creation visiteur et lancement de visite====");
 
         Visiteur visiteur = new Visiteur("Normand", "Nicolas", "France", 25, "Libre", polytechMusee);
+
+        visiteur.seDeplacer();
+        System.out.println(visiteur);
+
+        visiteur.seDeplacer();
+        System.out.println(visiteur);
+
+        visiteur.seDeplacer();
+        System.out.println(visiteur);
 
         visiteur.seDeplacer();
         System.out.println(visiteur);
