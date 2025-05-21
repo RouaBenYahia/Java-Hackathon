@@ -1,5 +1,7 @@
+package Oeuvres;
+
 public class Sculpture extends Oeuvre {
-    
+
     protected String materiaux;
     protected float hauteur;
 
