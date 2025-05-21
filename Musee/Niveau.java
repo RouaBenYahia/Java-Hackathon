@@ -43,4 +43,8 @@ public class Niveau {
         salles.remove(s);
     }
 
+    public ArrayList<Salle> getSalles() {
+        return this.salles;
+    }
+
 }
