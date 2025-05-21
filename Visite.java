@@ -1,11 +1,10 @@
-class Visite extends Visite{
+class Visite {
 
     Salle salleActuelle;
     int nbSalle;
     ArrayList<Salle> listeSalle;
 
-
-    public ajouterSalle(Salle Salle){
+    public void ajouterSalle(Salle Salle) {
         listeSalle.add(Salle);
         nbSalle = nbSalle + 1;
     }

@@ -1,22 +1,23 @@
-import java.utils.ArrayList;
+import java.util.ArrayList;
 
-class Thematique extends Visite{
+class Thematique extends Visite {
     String theme;
     int indexSalle;
 
-    public Thematique(String theme, Musee musee){
-        genereVisite(theme, musee)
+    public Thematique(String theme, Musee musee) {
+        genereVisite(theme, musee);
     }
-    genereVisite(String theme, musee){
+
+    void genereVisite(String theme, musee){
 
     }
 
-    public salleSuivante() throws IndexError{
+    public Salle salleSuivante() throws ArrayIndexOutOfBoundsException{
         if (this.indexSalle <= this.listeSalle.size()){
             this.listeSalle.get(indexSalle+1)
         }
         else{
-            throw new IndexError("La visite est terminée");
+            throw new ArrayIndexOutOfBoundsException("La visite est terminée");
         }
     }
 }
