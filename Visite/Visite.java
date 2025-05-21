@@ -3,7 +3,7 @@ package Visite;
 import java.util.ArrayList;
 import Musee.*;
 
-class Visite {
+public class Visite {
 
     Salle salleActuelle;
     int nbSalle;

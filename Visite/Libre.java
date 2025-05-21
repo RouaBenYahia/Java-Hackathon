@@ -2,7 +2,13 @@ package Visite;
 
 import Musee.*;
 
-class Libre extends Visite {
+public class Libre extends Visite {
+    public Salle salleActuelle;
+
+    public Libre(Salle salleInit) {
+        this.salleActuelle = salleInit;
+    }
+    
     public void ajouterSalle(Salle salle) {
         super.ajouterSalle(salle);
     }
