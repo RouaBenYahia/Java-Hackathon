@@ -1,0 +1,3 @@
+class Libre extends Libre{
+    List listeSalle;
+}

@@ -1,0 +1,5 @@
+class Visite extends Visite{
+
+    Salle salleActuelle;
+    int nbSalle;
+}

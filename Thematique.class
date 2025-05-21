@@ -1,0 +1,10 @@
+class Thematique extends Visite{
+    String theme;
+
+    public Thematique(String theme, Musee musee){
+        genereVisite(theme, musee)
+    }
+    private void genereVisite(String theme, musee){
+
+    }
+}
