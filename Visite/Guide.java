@@ -1,5 +1,7 @@
 package Visite;
 
+import Musee.*;
+
 class Guide extends Visite {
     int indexSalle;
 

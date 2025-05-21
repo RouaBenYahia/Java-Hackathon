@@ -1,5 +1,7 @@
 package Visite;
 
+import Musee.*;
+
 class Thematique extends Visite {
     String theme;
     int indexSalle;
