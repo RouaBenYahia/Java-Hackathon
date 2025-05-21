@@ -19,6 +19,9 @@ class Thematique extends Visite {
                 sallesTheme.add(listeSalles.get(i)); // On recupere les salles du bon theme
             }
         }
+        super.ajouterSalle(sallesTheme.get(0)); // Premiere salle du theme
+
+        // A FAIRE : Parcours des salle en direction des salle du theme
     }
 
     public Salle salleSuivante() throws ArrayIndexOutOfBoundsException {
