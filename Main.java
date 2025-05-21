@@ -80,6 +80,7 @@ public class Main {
 
         System.out.println(polytechMusee); // On affiche l'ensemble du musee dans la console pour verifier que tout est
                                            // bon
+        System.out.println(polytechMusee.getSalles());
 
         System.out.println("=====Creation visiteur et lancement de visite====");
 
