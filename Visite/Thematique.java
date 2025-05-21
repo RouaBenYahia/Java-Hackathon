@@ -1,6 +1,7 @@
 package Visite;
 
 import Musee.*;
+import java.util.ArrayList;
 
 class Thematique extends Visite {
     String theme;
@@ -11,7 +12,13 @@ class Thematique extends Visite {
     }
 
     void genereVisite(String theme, Musee musee) {
-
+        ArrayList<Salle> listeSalles = musee.getSalles(); // On recupere toute les salles d'un musée
+        ArrayList<Salle> sallesTheme = new ArrayList<Salle>();
+        for (int i = 0; i < listeSalles.size(); i++) {
+            if (listeSalles.get(i).getTheme() == theme) {
+                sallesTheme.add(listeSalles.get(i)); // On recupere les salles du bon theme
+            }
+        }
     }
 
     public Salle salleSuivante() throws ArrayIndexOutOfBoundsException {
