@@ -3,7 +3,7 @@ package Visite;
 import Musee.*;
 import java.util.ArrayList;
 
-class Thematique extends Visite {
+public class Thematique extends Visite {
     String theme;
     int indexSalle;
 

@@ -9,13 +9,15 @@ public class Salle {
     protected int nbVisiteurMoyen;
     protected boolean SalleAccessible;
     protected ArrayList<Salle> sallesvoisines;
+    protected int indexSalle ;
 
-    public Salle(String theme, int nbVisiteurMoyen, int nbVisiteur, boolean SalleAccessible) {
+    public Salle(String theme, int nbVisiteurMoyen, int nbVisiteur, boolean SalleAccessible,int indexSalle) {
         this.theme = theme;
         this.nbVisiteur = nbVisiteur;
         this.nbVisiteurMoyen = nbVisiteurMoyen;
         this.SalleAccessible = SalleAccessible;
         this.sallesvoisines = new ArrayList<>();
+        this.indexSalle=indexSalle;
 
     }
 
@@ -45,6 +47,10 @@ public class Salle {
         return sallesvoisines;
     }
 
+    public ArrayList<Salle> getSallesVoisines(){
+        return sallesvoisines;
+    }
+
     public void supprimerSalleVoisine(Salle sv) {
         sallesvoisines.remove(sv);
     }
@@ -63,6 +69,11 @@ public class Salle {
 
     public void SalleAccessible(boolean SalleAccessible) {
         this.SalleAccessible = SalleAccessible;
+    }
+
+
+    public  int getIndexSalle(){
+        return this.indexSalle;
     }
 
 }
