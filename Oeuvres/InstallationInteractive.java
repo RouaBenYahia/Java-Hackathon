@@ -1,12 +1,12 @@
 package Oeuvres;
 
-public class InstallationIntercative extends Oeuvre {
+public class InstallationInteractive extends Oeuvre {
 
     protected float duree;
 
     protected String format;
 
-    public InstallationIntercative(String titre, String auteur, String description, String theme) {
+    public InstallationInteractive(String titre, String auteur, String description, String theme) {
 
         super(titre, auteur, description, theme);
     }

@@ -1,3 +1,4 @@
+package Oeuvres;
 public class Oeuvre{
     
     protected String titre;
