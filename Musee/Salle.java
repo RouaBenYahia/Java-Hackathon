@@ -75,5 +75,8 @@ public class Salle {
     public  int getIndexSalle(){
         return this.indexSalle;
     }
+    public int calculernbVisiteurMoyen(){
+
+    }
 
 }

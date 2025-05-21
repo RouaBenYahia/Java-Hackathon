@@ -3,6 +3,9 @@ import Musee.Salle;
 import Musee.Niveau;
 
 
+import Musee.Salle;
+import Musee.Niveau;
+
 public class Manager  extends Utilisateur{
       
     public Manager (String nom,String prenom,String pays,int age){
