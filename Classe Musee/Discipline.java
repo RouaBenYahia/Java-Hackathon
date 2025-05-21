@@ -1,16 +1,21 @@
+package Musee;
+
 public class Discipline {
-    
+
     protected String nom;
-    public Discipline(String nom){
-        this.nom=nom;
+
+    public Discipline(String nom) {
+        this.nom = nom;
     }
-      public String getNom(){
+
+    public String getNom() {
         return this.nom;
     }
-    public  void setNom(String nom1){
-        this.nom="";
+
+    public void setNom(String nom1) {
+        this.nom = "";
         nom.concat(nom1);
-    
+
     }
-    
+
 }

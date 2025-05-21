@@ -1,14 +1,19 @@
+package Musee;
+
 public class Collection {
     protected String nom;
-    public Collection(String nom){
-        this.nom=nom;
+
+    public Collection(String nom) {
+        this.nom = nom;
     }
-      public String getNom(){
+
+    public String getNom() {
         return this.nom;
     }
-    public  void setNom(String nom1){
-        this.nom="";
+
+    public void setNom(String nom1) {
+        this.nom = "";
         nom.concat(nom1);
-    
+
     }
 }
