@@ -6,11 +6,16 @@ public class Libre extends Visite {
     public Salle salleActuelle;
 
     public Libre(Musee musee) {
-        System.out.println(musee.getSalles());
+        super(musee);
         this.salleActuelle = musee.getSalles().get(0);
     }
 
     public void ajouterSalle(Salle salle) {
-        super.ajouterSalle(salle);
+        this.salleActuelle = salle;
+        this.listeSalle.add(salle);
+    }
+
+    public Salle getSalleActuelle() {
+        return this.salleActuelle;
     }
 }

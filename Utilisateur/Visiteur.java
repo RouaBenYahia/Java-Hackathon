@@ -12,19 +12,20 @@ public class Visiteur extends Utilisateur {
 
     public Visiteur(String nom, String prenom, String pays, int age, String typeVisite, Musee musee) {
         super(nom, prenom, pays, age);
-        if (typeVisite == "Libre") {
-            System.out.println("a");
-            this.visite = new Libre(musee);
-        }
-        if (typeVisite == "Guide") {
-            System.out.println("b");
 
-            this.visite = new Guide(musee, 10);
-        } else {
-            System.out.println("c");
+        this.visite = new Libre(musee);
 
-            this.visite = new Thematique(typeVisite, musee);
-        }
+        /*
+         * if (typeVisite == "Guide") {
+         * System.out.println("b");
+         * 
+         * this.visite = new Guide(musee, 10);
+         * } else {
+         * System.out.println("c");
+         * 
+         * this.visite = new Thematique(typeVisite, musee);
+         * }
+         */
         this.typeVisite = typeVisite;
 
     }
