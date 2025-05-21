@@ -7,3 +7,7 @@
 BEN YAHIA Roua
 OULBAZ Hajare
 BEUNARD Aubin
+
+## Comment lancer le projet :
+
+La commande java Main permet de lancer l'ensemble de nos test
