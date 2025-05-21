@@ -1,5 +1,5 @@
 public class Oeuvre{
-    public class Oeuvre {
+    
     protected String titre;
     protected String auteur;
     protected String description;
@@ -41,4 +41,3 @@ public class Oeuvre{
     }
 }
 
-}
