@@ -73,9 +73,18 @@ public class Musee {
         ArrayList<Salle> listeSalle = new ArrayList<Salle>();
         for (int batIndex = 0; batIndex < this.batiments.size(); batIndex++) {
             Batiment batiment = this.batiments.get(batIndex);
-            batiment.getSalles();
+            listeSalle.addAll(batiment.getSalles());
         }
         return listeSalle;
+    }
+
+    public String toString() {
+        String resultat = "Le musee s'appelle " + this.nom + " et est situe a " + this.ville + ", " + this.pays
+                + ". Il contient " + batiments.size() + " batiment : \n";
+        for (int i = 0; i < batiments.size(); i++) {
+            resultat = resultat + batiments.get(i).toString() + "\n";
+        }
+        return resultat;
     }
 
 }

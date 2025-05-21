@@ -5,19 +5,19 @@ import java.util.ArrayList;
 public class Salle {
 
     protected String theme;
+    public String nom;
     protected int nbVisiteur;
     protected int nbVisiteurMoyen;
-    protected boolean SalleAccessible;
     protected ArrayList<Salle> sallesvoisines;
-    protected int indexSalle ;
+    protected int indexSalle;
 
-    public Salle(String theme, int nbVisiteurMoyen, int nbVisiteur, boolean SalleAccessible,int indexSalle) {
+    public Salle(String nom, String theme, int nbVisiteurMoyen, int nbVisiteur, int indexSalle) {
+        this.nom = nom;
         this.theme = theme;
         this.nbVisiteur = nbVisiteur;
         this.nbVisiteurMoyen = nbVisiteurMoyen;
-        this.SalleAccessible = SalleAccessible;
-        this.sallesvoisines = new ArrayList<>();
-        this.indexSalle=indexSalle;
+        this.sallesvoisines = new ArrayList<Salle>();
+        this.indexSalle = indexSalle;
 
     }
 
@@ -47,10 +47,6 @@ public class Salle {
         return sallesvoisines;
     }
 
-    public ArrayList<Salle> getSallesVoisines(){
-        return sallesvoisines;
-    }
-
     public void supprimerSalleVoisine(Salle sv) {
         sallesvoisines.remove(sv);
     }
@@ -63,20 +59,18 @@ public class Salle {
         this.nbVisiteur = nbVisiteur - 1;
     }
 
-    public boolean getSalleAccessible() {
-        return this.SalleAccessible;
-    }
-
-    public void SalleAccessible(boolean SalleAccessible) {
-        this.SalleAccessible = SalleAccessible;
-    }
-
-
-    public  int getIndexSalle(){
+    public int getIndexSalle() {
         return this.indexSalle;
     }
     public int calculernbVisiteurMoyen(){
 
     }
 
+    public String toString() {
+        String resultat = this.nom + " est de theme " + this.theme + " et permet d'acceder a ";
+        for (int i = 0; i < this.sallesvoisines.size(); i++) {
+            resultat = resultat + this.sallesvoisines.get(i).nom + ", ";
+        }
+        return resultat + "\n";
+    }
 }

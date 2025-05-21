@@ -53,4 +53,12 @@ public class Batiment {
         }
         return listeSalle;
     }
+
+    public String toString() {
+        String resultat = "Le batiment s'appelle " + this.nom + " et contient " + this.niveaux.size() + " niveaux :\n";
+        for (int i = 0; i < this.niveaux.size(); i++) {
+            resultat = resultat + this.niveaux.get(i).toString() + "\n";
+        }
+        return resultat;
+    }
 }
