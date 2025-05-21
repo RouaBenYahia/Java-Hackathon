@@ -45,4 +45,12 @@ public class Batiment {
         niveaux.remove(n);
     }
 
+    public ArrayList<Salle> getSalles() {
+        ArrayList<Salle> listeSalle = new ArrayList<Salle>();
+        for (int nivIndex = 0; nivIndex < this.niveaux.size(); nivIndex++) {
+            Niveau niveau = this.niveaux.get(nivIndex);
+            listeSalle.addAll(niveau.getSalles());
+        }
+        return listeSalle;
+    }
 }

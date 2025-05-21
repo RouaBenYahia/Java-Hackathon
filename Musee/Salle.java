@@ -43,8 +43,8 @@ public class Salle {
         sallesvoisines.add(sv);
     }
 
-    public int getNombreSalleVoisines() {
-        return sallesvoisines.size();
+    public ArrayList<Salle> getSalleVoisines() {
+        return sallesvoisines;
     }
 
     public ArrayList<Salle> getSallesVoisines(){

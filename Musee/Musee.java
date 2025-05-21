@@ -69,4 +69,13 @@ public class Musee {
         batiments.remove(b);
     }
 
+    public ArrayList<Salle> getSalles() {
+        ArrayList<Salle> listeSalle = new ArrayList<Salle>();
+        for (int batIndex = 0; batIndex < this.batiments.size(); batIndex++) {
+            Batiment batiment = this.batiments.get(batIndex);
+            batiment.getSalles();
+        }
+        return listeSalle;
+    }
+
 }
